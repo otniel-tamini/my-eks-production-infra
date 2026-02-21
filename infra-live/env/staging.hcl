@@ -1,5 +1,5 @@
 env                  = "staging"
-vpc-name             = "barlion"
+vpc-name             = "otniel"
 azs                  = ["us-east-1a", "us-east-1b", "us-east-1c"] # ✅ Fix here
 vpc-cidr             = "10.16.0.0/16"
 private-subnets-cidr = ["10.16.1.0/24", "10.16.2.0/24", "10.16.3.0/24"]

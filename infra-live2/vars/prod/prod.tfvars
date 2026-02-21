@@ -1,6 +1,6 @@
 env          = "prod"
-vpc-name     = "barlion"
-cluster_name = "barilon"
+vpc-name     = "otniel"
+cluster_name = "otniel"
 
 azs = [
   "us-east-1a",
