@@ -92,7 +92,7 @@ jobs:
         id: apply
 
       - name: update kubeconfig
-        run: aws eks update-kubeconfig --name barilon --region us-east-1
+        run: aws eks update-kubeconfig --name otniel --region us-east-1
         id: update_kubeconfig
 
       - name: Deploy ingress resources to expose ArgoCD and Grafana
